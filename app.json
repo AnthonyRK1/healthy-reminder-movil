@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Healthy Reminder Navegación",
+    "slug": "healthy-reminder-navegacion-anidada",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E8F7F4"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
